@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "id": "17893338733f47b2a46e676f8253bc25",
+  "name": "Project status",
+  "icon": { "kind": "executable" },
+  "workingDirectory": "D:\\Projects\\Example",
+  "terminal": "keepOpen",
+  "action": {
+    "type": "shell",
+    "shell": "C:\\Windows\\System32\\cmd.exe",
+    "adapter": "cmd",
+    "command": "git status --short"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "id": "ef64c26ba75943cab162b48f91cad094",
+  "name": "Brave · Work",
+  "icon": { "kind": "badge", "text": "W", "colour": "#1753A8" },
+  "terminal": "normal",
+  "action": {
+    "type": "program",
+    "executable": "C:\\Program Files\\BraveSoftware\\Brave-Browser\\Application\\brave.exe",
+    "arguments": ["--profile-directory=Profile 2", "--new-window"]
+  },
+  "requiredDirectories": ["C:\\Users\\Alex\\AppData\\Local\\BraveSoftware\\Brave-Browser\\User Data\\Profile 2"],
+  "preset": { "type": "brave", "directory": "Profile 2" }
+}

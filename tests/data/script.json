@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "id": "62d4bf8793cd4593ab67d9ad39b93198",
+  "name": "Report · Paris",
+  "icon": { "kind": "badge", "text": "R", "colour": "#14705E" },
+  "workingDirectory": "D:\\Reports",
+  "terminal": "keepOpen",
+  "action": {
+    "type": "script",
+    "interpreter": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+    "adapter": "powershell",
+    "interpreterArguments": ["-NoProfile"],
+    "script": "D:\\My Tools\\Build Report.ps1",
+    "arguments": ["-Office", "Paris", "-Period", "Last month"]
+  }
+}
